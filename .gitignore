@@ -1,0 +1,8 @@
+*.sqlite3
+__pycache__/
+.venv/
+checkpoints/
+runs/
+data/private/
+.env
+*.safetensors
